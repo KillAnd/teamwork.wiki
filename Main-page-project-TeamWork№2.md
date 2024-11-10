@@ -23,12 +23,10 @@ API: RESTful API.
 
 Ссылки на другие документы:
 
-[Описание требований]()
+[Описание требований](https://github.com/KillAnd/teamwork/wiki/Description-of-requirements)
 
-[Таблица отслеживания статуса реализации требования]()
+[Описание архитектуры приложения](https://github.com/KillAnd/teamwork/wiki/Description-of-the-application-architecture)
 
-[Описание архитектуры приложения]()
+[Документация REST API](https://github.com/KillAnd/teamwork/wiki/Document-REST-API)
 
-[Документация REST API]()
-
-[Инструкция по развертыванию]()
+[Инструкция по развертыванию](https://github.com/KillAnd/teamwork/wiki/Instructions-for-deploying-the-project)
